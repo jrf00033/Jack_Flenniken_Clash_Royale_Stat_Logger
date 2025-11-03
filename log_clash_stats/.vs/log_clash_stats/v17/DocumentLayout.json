@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\jackf\\Jack_Flenniken_Clash_Royale_Stat_Logger\\log_clash_stats\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87CA21B9-C4AD-4E50-B12A-5EC5C1C3192A}|log_clash_stats.pyproj|C:\\Users\\jackf\\Jack_Flenniken_Clash_Royale_Stat_Logger\\log_clash_stats\\log_clash_stats.py||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{87CA21B9-C4AD-4E50-B12A-5EC5C1C3192A}|log_clash_stats.pyproj|solutionrelative:log_clash_stats.py||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "log_clash_stats.py",
+              "DocumentMoniker": "C:\\Users\\jackf\\Jack_Flenniken_Clash_Royale_Stat_Logger\\log_clash_stats\\log_clash_stats.py",
+              "RelativeDocumentMoniker": "log_clash_stats.py",
+              "ToolTip": "C:\\Users\\jackf\\Jack_Flenniken_Clash_Royale_Stat_Logger\\log_clash_stats\\log_clash_stats.py",
+              "RelativeToolTip": "log_clash_stats.py",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-03T19:02:37.707Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
